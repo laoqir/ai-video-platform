@@ -1,0 +1,11 @@
+node_modules/
+dist/
+output/
+accounts/
+config.json
+*.pyc
+__pycache__/
+.env
+backend/vendor/
+*.egg-info/
+.venv/

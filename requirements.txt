@@ -1,0 +1,15 @@
+fastapi==0.115.6
+uvicorn==0.32.1
+movie py==2.1.2
+edge-tts==6.1.19
+faster-whisper==1.1.0
+openai==1.56.1
+requests>=2.31.0
+pyyaml
+PyJWT
+playwright
+runwayml
+diffusers
+transformers
+accelerate
+torch

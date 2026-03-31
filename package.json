@@ -1,0 +1,29 @@
+{
+  "name": "ai-video-platform",
+  "version": "1.0.0",
+  "description": "AI短视频一键生产发布平台",
+  "main": "dist/electron/main.js",
+  "scripts": {
+    "dev": "concurrently \"vite\" \"electron .\"",
+    "build": "vite build && electron-builder",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "antd": "^5.22.0",
+    "@ant-design/icons": "^5.5.2",
+    "zustand": "^5.0.2",
+    "electron": "^33.2.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "electron-builder": "^25.1.8",
+    "concurrently": "^9.1.2"
+  }
+}
